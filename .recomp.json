@@ -1,0 +1,14 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "NCAA March Madness 2001",
+  "system": "PS1",
+  "type": "decomp",
+  "status": "paused",
+  "project": "ncaamm2001_remix",
+  "toolchain": "splat",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-01320"
+  },
+  "notes": "Matching progress is 12.68% bytes · 1,596/3,491 functions as of December 3, 2026. Work on the listed target is paused. Splat is the planned export layout."
+}
